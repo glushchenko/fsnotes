@@ -862,7 +862,9 @@ public class Project: NSObject {
                 || item.path.contains(".revisions")
                 || item.path.contains("/.")
                 || item == UserDefaultsManagement.trashURL {
-                fileEnumerator.skipDescendants()
+                if (try? item.resourceValues(forKeys: [.isDirectoryKey]).isDirectory) == true {
+                    fileEnumerator.skipDescendants()
+                }
                 continue
             }
             urls.append(item)

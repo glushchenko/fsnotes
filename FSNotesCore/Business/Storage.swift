@@ -845,7 +845,9 @@ class Storage {
                 || item.path.contains(".textbundle")
                 || item.path.contains(".revisions")
                 || item.path.contains("/.git") {
-                fileEnumerator.skipDescendants()
+                if (try? item.resourceValues(forKeys: [.isDirectoryKey]).isDirectory) == true {
+                    fileEnumerator.skipDescendants()
+                }
                 continue
             }
             urls.append(item)
