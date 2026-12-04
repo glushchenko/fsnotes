@@ -5,6 +5,12 @@
       "comment" : "Name in the macOS Share menu.",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSNotes"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -131,6 +137,12 @@
       "comment" : "Localized short name of the Share extension.",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSNotes"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",

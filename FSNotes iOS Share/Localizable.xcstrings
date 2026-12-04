@@ -3,6 +3,12 @@
   "strings" : {
     "Inbox" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الوارد"
+          }
+        },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
@@ -25,6 +31,12 @@
     },
     "New note" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ملاحظة جديدة"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",

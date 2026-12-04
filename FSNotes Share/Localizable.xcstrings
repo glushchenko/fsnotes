@@ -4,6 +4,12 @@
     "Cancel": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إلغاء"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -129,6 +135,12 @@
     "Couldn’t save this item. Check that it’s accessible and try again.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر حفظ هذا العنصر. تأكد من إمكانية الوصول إليه ثم أعد المحاولة."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -255,6 +267,12 @@
       "comment": "The Markdown format name.",
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Markdown"
+          }
+        },
         "ar-IQ": {
           "stringUnit": {
             "state": "translated",
@@ -380,6 +398,12 @@
     "Preparing note…": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جارٍ تجهيز الملاحظة…"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -505,6 +529,12 @@
     "Save a page, text, images or files to Inbox.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "احفظ صفحة أو نصًا أو صورًا أو ملفات في الوارد."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -630,6 +660,12 @@
     "Save to Inbox": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حفظ في الوارد"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -755,6 +791,12 @@
     "Shared Page": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صفحة مشتركة"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -880,6 +922,12 @@
     "Turn off to save as plain text.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أوقف هذا الخيار للحفظ كنص عادي."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",

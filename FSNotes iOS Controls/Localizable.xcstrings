@@ -3,6 +3,12 @@
   "strings" : {
     "%lld in Inbox for 7+ days" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld في الوارد منذ 7 أيام أو أكثر"
+          }
+        },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
@@ -93,6 +99,12 @@
     },
     "Inbox" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الوارد"
+          }
+        },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
@@ -175,6 +187,12 @@
     },
     "Inbox is empty" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الوارد فارغ"
+          }
+        },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
@@ -257,6 +275,12 @@
     },
     "Inbox Summary" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ملخص الوارد"
+          }
+        },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
@@ -351,6 +375,12 @@
     },
     "Notes in Inbox: %lld" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الملاحظات في الوارد: %lld"
+          }
+        },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
@@ -433,6 +463,12 @@
     },
     "Open FSNotes to load your Inbox summary." : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "افتح FSNotes لتحميل ملخص الوارد."
+          }
+        },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
@@ -515,6 +551,12 @@
     },
     "See how many notes are in your Inbox and how many have been there for at least a week." : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اطّلع على عدد الملاحظات في الوارد وعدد الملاحظات الموجودة فيه منذ أسبوع على الأقل."
+          }
+        },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
@@ -597,6 +639,12 @@
     },
     "Total notes: %lld" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إجمالي الملاحظات: %lld"
+          }
+        },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",

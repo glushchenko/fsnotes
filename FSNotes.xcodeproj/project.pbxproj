@@ -2402,6 +2402,7 @@
 				Base,
 				de,
 				es,
+				ar,
 				"ar-IQ",
 				"zh-Hans",
 				ko,
