@@ -209,13 +209,7 @@ public class Project: NSObject {
     public func saveCache() {
         guard isReadyForCacheSaving, let cacheURL = getCacheURL() else { return }
 
-        var notes = storage.noteList.filter({ $0.project == self })
-
-        for note in notes {
-            if note.isEncrypted() {
-                _ = note.lock()
-            }
-        }
+        var notes = storage.noteList.filter { $0.project == self && !$0.isUnlocked() }
         
         // Deduplicate
         let deduplicatedNotes = notes.reduce(into: [String: Note]()) { result, object in
@@ -232,7 +226,7 @@ public class Project: NSObject {
 
         do {
             let data = try jsonEncoder.encode(meta)
-            try data.write(to: cacheURL)
+            try data.write(to: cacheURL, options: .atomic)
 
             print("Cache saved for: \(self.label)")
         } catch {

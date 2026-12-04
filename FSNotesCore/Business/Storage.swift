@@ -1490,7 +1490,7 @@ class Storage {
             let url = cacheDir.appendingPathComponent("sidebarTree")
             
             do {
-                try data.write(to: url)
+                try data.write(to: url, options: .atomic)
                 print("B. Sidebar tree caching is finished")
             } catch {
                 print("Sidebar caching error")

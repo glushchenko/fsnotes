@@ -286,8 +286,6 @@ class EditorViewController: UIViewController,
         editArea.refreshConcealedSyntax()
         
         if let query = self.getSearchText(), query.count > 0 {
-            UIApplication.getVC().enableSearchFocus(string: query)
-            
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) {
                 self.openSearchWithText(query)
             }

@@ -160,16 +160,17 @@ public class Note: NSObject  {
 
     func getMeta() -> NoteMeta {
         let date = creationDate ?? Date()
+        let encrypted = isEncrypted()
         return NoteMeta(
             url: url,
-            attachments: attachments,
-            imageUrl: imageUrl,
-            title: title,
-            preview: preview,
+            attachments: encrypted ? nil : attachments,
+            imageUrl: encrypted ? nil : imageUrl,
+            title: encrypted ? "" : title,
+            preview: encrypted ? "" : preview,
             modificationDate: modifiedLocalAt,
             creationDate: date,
             pinned: isPinned,
-            tags: tags, 
+            tags: encrypted ? [] : tags,
             selectedRange: selectedRange
         )
     }

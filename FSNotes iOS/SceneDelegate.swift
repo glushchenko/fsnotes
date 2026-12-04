@@ -94,12 +94,17 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     }
 
     func sceneWillEnterForeground(_ scene: UIScene) {
-        // Called as the scene transitions from the background to the foreground.
+        UserDefaultsManagement.crashedLastTime = true
     }
 
     func sceneDidEnterBackground(_ scene: UIScene) {
-        // Called as the scene transitions from the foreground to the background.
         saveEditorState()
+
+        if listController.isLoadedDB {
+            listController.storage.saveProjectsCache()
+        }
+
+        UserDefaultsManagement.crashedLastTime = false
         refreshInboxWidget()
     }
 
