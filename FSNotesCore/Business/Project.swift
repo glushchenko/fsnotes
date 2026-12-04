@@ -326,9 +326,7 @@ public class Project: NSObject {
         
         storage.loadPins(notes: notes)
 
-        for note in notes {
-            storage.add(note)
-        }
+        storage.add(notes)
 
         loadNotesPreview()
         _ = loadWebAPI()
@@ -565,6 +563,11 @@ public class Project: NSObject {
         let memoryNotes = Storage.shared().noteList.filter({ $0.project == self })
         let fileSystemNotes = fetchNotes()
 
+        // Looked up by URL: searching the other list for each note took about n² URL
+        // comparisons for a folder of n notes (minutes for tens of thousands of notes)
+        let memoryByURL = Dictionary(memoryNotes.map({ ($0.url, $0) }), uniquingKeysWith: { first, _ in first })
+        let fileSystemByURL = Dictionary(fileSystemNotes.map({ ($0.url, $0) }), uniquingKeysWith: { first, _ in first })
+
         let cachedNotes = Set(memoryNotes.map({ $0.url }))
         let currentNotes = Set(fileSystemNotes.map({ $0.url }))
 
@@ -572,22 +575,23 @@ public class Project: NSObject {
         let added = currentNotes.subtracting(cachedNotes)
 
         for removeURL in removed {
-            if let note = memoryNotes.first(where: { $0.url == removeURL }) {
+            if let note = memoryByURL[removeURL] {
                 foundRemoved.append(note)
                 storage.removeBy(note: note)
             }
         }
 
         for addURL in added {
-            if let note = fileSystemNotes.first(where: { $0.url == addURL }) {
+            if let note = fileSystemByURL[addURL] {
                 note.load()
                 foundAdded.append(note)
-                storage.add(note)
             }
         }
 
+        storage.add(foundAdded)
+
         for memoryNote in memoryNotes {
-            if let note = fileSystemNotes.first(where: { $0.url == memoryNote.url }) {
+            if let note = fileSystemByURL[memoryNote.url] {
                 if memoryNote.modifiedLocalAt != note.modifiedLocalAt {
                     memoryNote.forceLoad()
                     foundChanged.append(memoryNote)

@@ -612,6 +612,38 @@ class Storage {
         }
     }
 
+    private struct NoteKey: Hashable {
+        let project: URL
+        let name: String
+
+        init(_ note: Note) {
+            project = note.project.url
+            name = note.name
+        }
+    }
+
+    /// Adds the notes not in the list yet, like add(_:) for each, but checks them against an index
+    /// of the list: checking each against the whole list made loading a folder of n notes take
+    /// about n²/2 name comparisons (minutes for tens of thousands of notes).
+    func add(_ notes: [Note]) {
+        noteListLock.lock()
+        defer { noteListLock.unlock() }
+
+        var existing = Set(_noteList.map { NoteKey($0) })
+
+        for note in notes {
+            #if os(iOS)
+            guard note.hasLocalContent() else { continue }
+            #endif
+
+            if existing.insert(NoteKey(note)).inserted {
+                _noteList.append(note)
+            } else {
+                print("Note already exists: \(note.name) (\(note.url))")
+            }
+        }
+    }
+
     public func contains(note: Note) -> Bool {
         noteListLock.lock()
         defer { noteListLock.unlock() }
