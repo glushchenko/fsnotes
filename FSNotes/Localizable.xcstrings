@@ -3,6 +3,12 @@
   "strings" : {
     "Add" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إضافة"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -122,6 +128,12 @@
     "Add External Folder..." : {
       "comment" : "Menu Library",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إضافة مجلد خارجي..."
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -240,6 +252,12 @@
     },
     "Are you really want to remove %d tag(s)? This action can not be undone." : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هل تريد إزالة الوسوم المحددة (%d)؟ لا يمكن التراجع عن هذا الإجراء."
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -358,6 +376,12 @@
     },
     "Are you sure you want to irretrievably delete %d note(s)?" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هل تريد حذف الملاحظات المحددة (%d) نهائيًا؟"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -476,6 +500,12 @@
     },
     "Are you sure you want to remove project \"%@\" and all files inside?" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هل تريد إزالة المشروع \"%@\" وجميع الملفات التي بداخله؟"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -595,6 +625,12 @@
     "Back up storage" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نسخ احتياطي للتخزين"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -714,6 +750,12 @@
     "Cancel" : {
       "comment" : "Delete menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إلغاء"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -834,6 +876,12 @@
       "comment" : "Menu",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تغيير تاريخ الإنشاء"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -953,6 +1001,12 @@
     "Change Creation Date" : {
       "comment" : "File Menu\nMenu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تغيير تاريخ الإنشاء"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1071,6 +1125,12 @@
     },
     "Clear" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مسح"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1189,6 +1249,12 @@
     },
     "Clipboard successfully saved" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم حفظ محتوى الحافظة بنجاح"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1230,6 +1296,12 @@
     "Close" : {
       "comment" : "File Menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إغلاق"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1349,6 +1421,12 @@
     "Commit & Push “%@”" : {
       "comment" : "Menu Library",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إيداع ودفع “%@”"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1467,6 +1545,12 @@
     },
     "Commit message:" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "رسالة الإيداع:"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1585,6 +1669,12 @@
     },
     "Connection established successfully 🤟" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم الاتصال بنجاح 🤟"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1703,6 +1793,12 @@
     },
     "Convert to Plain" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تحويل إلى نص عادي"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1821,6 +1917,12 @@
     },
     "Convert to TextBundle" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تحويل إلى TextBundle"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1939,6 +2041,12 @@
     },
     "Copy HTML" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نسخ HTML"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2057,6 +2165,12 @@
     },
     "Copy Link" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نسخ الرابط"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2175,6 +2289,12 @@
     },
     "Copy Plain Text" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نسخ كنص عادي"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2294,6 +2414,12 @@
     "Copy Title" : {
       "comment" : "File Menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نسخ العنوان"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2413,6 +2539,12 @@
     "Copy URL" : {
       "comment" : "File Menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نسخ URL"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2532,6 +2664,12 @@
     "Create Folder" : {
       "comment" : "Menu Library",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إنشاء مجلد"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2573,6 +2711,12 @@
     "Create Web Page" : {
       "comment" : "File Menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إنشاء صفحة ويب"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2693,6 +2837,12 @@
       "comment" : "Menu",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تاريخ الإنشاء:"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2811,6 +2961,12 @@
     },
     "Current password does not match with password in keychain" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "كلمة المرور الحالية لا تطابق كلمة المرور المحفوظة في سلسلة المفاتيح"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2930,6 +3086,12 @@
     "Decrypt" : {
       "comment" : "File Menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فك التشفير"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3049,6 +3211,12 @@
     "Decrypt Folder" : {
       "comment" : "Menu Library",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فك تشفير المجلد"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3167,6 +3335,12 @@
     },
     "Default storage path should not be equal to Git path." : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يجب ألا يكون مسار التخزين الافتراضي هو نفسه مسار Git."
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3286,6 +3460,12 @@
     "Delete" : {
       "comment" : "File Menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حذف"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3405,6 +3585,12 @@
     "Delete Folder" : {
       "comment" : "Menu Library",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حذف المجلد"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3524,6 +3710,12 @@
     "Delete Tag" : {
       "comment" : "Menu Library",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حذف الوسم"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3643,6 +3835,12 @@
     "Delete Web Page" : {
       "comment" : "File Menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حذف صفحة الويب"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3762,6 +3960,12 @@
     "Do you want force checkout?" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هل تريد فرض تنفيذ checkout؟"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3880,6 +4084,12 @@
     },
     "Do you want to move current notes in the new destination?" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هل تريد نقل الملاحظات الحالية إلى الوجهة الجديدة؟"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3998,6 +4208,12 @@
     },
     "Documents" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المستندات"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4116,6 +4332,12 @@
     },
     "Done" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4157,6 +4379,12 @@
     "Duplicate" : {
       "comment" : "File Menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تكرار"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4275,6 +4503,12 @@
     },
     "Edit Link…" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعديل الرابط…"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4393,6 +4627,12 @@
     },
     "Empty Bin" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إفراغ سلة المهملات"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4511,6 +4751,12 @@
     },
     "Empty password" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "كلمة المرور فارغة"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4629,6 +4875,12 @@
     },
     "Enter an encryption password:" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أدخل كلمة مرور التشفير:"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4747,6 +4999,12 @@
     },
     "Enter Master Password" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أدخل كلمة المرور الرئيسية"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4865,6 +5123,12 @@
     },
     "Folder with name '%@' already exist" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يوجد مجلد باسم '%@' بالفعل"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4983,6 +5247,12 @@
     },
     "Font" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الخط"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5102,6 +5372,12 @@
     "Force Delete" : {
       "comment" : "File Menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حذف إجباري"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5221,6 +5497,12 @@
     "FSNotes [edit]" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSNotes [تعديل]"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5340,6 +5622,12 @@
     "FSNotes [preview]" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FSNotes [معاينة]"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5458,6 +5746,12 @@
     },
     "git error" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "خطأ Git"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5576,6 +5870,12 @@
     },
     "Git error" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "خطأ Git"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5695,6 +5995,12 @@
     "Git push error" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "خطأ في دفع Git"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5814,6 +6120,12 @@
     "Git repository already exists, delete it and clone again??" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مستودع Git موجود بالفعل. هل تريد حذفه واستنساخه من جديد؟"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5933,6 +6245,12 @@
     "Hide Markdown syntax" : {
       "comment" : "Editor setting",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إخفاء رموز Markdown"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5955,6 +6273,12 @@
     },
     "Hide Note List" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إخفاء قائمة الملاحظات"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6073,6 +6397,12 @@
     },
     "Hide Sidebar" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إخفاء الشريط الجانبي"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6192,6 +6522,12 @@
     "History" : {
       "comment" : "File Menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "السجل"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6310,6 +6646,12 @@
     },
     "iCloud Drive" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud Drive"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6429,6 +6771,12 @@
     "Import" : {
       "comment" : "File Menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "استيراد"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6547,6 +6895,12 @@
     },
     "Inbox" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الوارد"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6666,6 +7020,12 @@
     "Libgit2 error" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "خطأ Libgit2"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6785,6 +7145,12 @@
     "Libgit2 error: (code)" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "خطأ Libgit2: (code)"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -6904,6 +7270,12 @@
     "Link" : {
       "extractionState" : "migrated",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الرابط"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7023,6 +7395,12 @@
     "Lock" : {
       "comment" : "File Menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قفل"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7141,6 +7519,12 @@
     },
     "Lock All Encrypted" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قفل كل العناصر المشفّرة"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7260,6 +7644,12 @@
     "Lock Folder" : {
       "comment" : "Menu Library",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قفل المجلد"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7378,6 +7768,12 @@
     },
     "Locked" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مقفل"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7496,6 +7892,12 @@
     },
     "Make Link" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إنشاء رابط"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7614,6 +8016,12 @@
     },
     "Master password:" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "كلمة المرور الرئيسية:"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7733,6 +8141,12 @@
     "Move" : {
       "comment" : "File Menu\nMenu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نقل"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7851,6 +8265,12 @@
     },
     "Move error" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "خطأ في النقل"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -7970,6 +8390,12 @@
     "New" : {
       "comment" : "File Menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "جديد"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8089,6 +8515,12 @@
     "New folder" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مجلد جديد"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8208,6 +8640,12 @@
     "New Folder" : {
       "comment" : "Menu Library",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مجلد جديد"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8327,6 +8765,12 @@
     "New Note" : {
       "comment" : "File Menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ملاحظة جديدة"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8446,6 +8890,12 @@
     "New Note in New Window" : {
       "comment" : "File Menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ملاحظة جديدة في نافذة جديدة"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8564,6 +9014,12 @@
     },
     "New project" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مشروع جديد"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8682,6 +9138,12 @@
     },
     "No" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8800,6 +9262,12 @@
     },
     "None Selected" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لم يتم تحديد شيء"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -8918,6 +9386,12 @@
     },
     "Note with name \"%@\" already exists in selected directory." : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "توجد ملاحظة باسم \"%@\" بالفعل في المجلد المحدد."
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9037,6 +9511,12 @@
     "Notes" : {
       "comment" : "Sidebar label",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الملاحظات"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9155,6 +9635,12 @@
     },
     "OK" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "موافق"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9274,6 +9760,12 @@
     "Open External" : {
       "comment" : "File Menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فتح في تطبيق خارجي"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9393,6 +9885,12 @@
     "Open note" : {
       "comment" : "Document opened",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فتح الملاحظة"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9512,6 +10010,12 @@
     "Open Note in New Window" : {
       "comment" : "File Menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فتح الملاحظة في نافذة جديدة"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9630,6 +10134,12 @@
     },
     "Otherwise, the database of your notes will be available at: " : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بخلاف ذلك، ستكون قاعدة بيانات ملاحظاتك متاحة في: "
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9748,6 +10258,12 @@
     },
     "Password:" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "كلمة المرور:"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9866,6 +10382,12 @@
     },
     "Path not available" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المسار غير متاح"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -9985,6 +10507,12 @@
     "Pin" : {
       "comment" : "File Menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تثبيت"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10104,6 +10632,12 @@
     "Please enter image title:" : {
       "comment" : "Edit area",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أدخل عنوان الصورة:"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10222,6 +10756,12 @@
     },
     "Please enter password for current note" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يرجى إدخال كلمة مرور الملاحظة الحالية"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10340,6 +10880,12 @@
     },
     "Please enter project name:" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أدخل اسم المشروع:"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10458,6 +11004,12 @@
     },
     "Please enter tag name:" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أدخل اسم الوسم:"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10578,6 +11130,12 @@
       "comment" : "Menu",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أدخل الوسوم (مفصولة بفواصل):"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10696,6 +11254,12 @@
     },
     "Please init git repository before (Preferences -> Git -> Init/commit)" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يرجى تهيئة مستودع Git أولًا (التفضيلات ← Git ← Init/commit)"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10814,6 +11378,12 @@
     },
     "Please select private and public key" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يرجى تحديد المفتاح الخاص والمفتاح العام"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -10932,6 +11502,12 @@
     },
     "Please select private key" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يرجى تحديد المفتاح الخاص"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11050,6 +11626,12 @@
     },
     "Please try again" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يرجى المحاولة مرة أخرى"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11170,6 +11752,12 @@
       "comment" : "Localizable.strings\n FSNotes\n \n Created by Oleksandr Glushchenko on 7/4/18.\n Copyright © 2018 Oleksandr Glushchenko. All rights reserved.",
       "extractionState" : "migrated",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التفضيلات"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11289,6 +11877,12 @@
     "Print" : {
       "comment" : "File Menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "طباعة"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11407,6 +12001,12 @@
     },
     "Quit FSNotes" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إنهاء FSNotes"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11525,6 +12125,12 @@
     },
     "Recents" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عمليات البحث الأخيرة"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11643,6 +12249,12 @@
     },
     "Recents Search" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عمليات البحث الأخيرة"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11762,6 +12374,12 @@
     "Remove" : {
       "comment" : "Delete menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إزالة"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11880,6 +12498,12 @@
     },
     "Remove Link" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إزالة الرابط"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -11998,6 +12622,12 @@
     },
     "Remove note(s)" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حذف الملاحظات"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12116,6 +12746,12 @@
     },
     "Remove Tags" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إزالة الوسوم"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12235,6 +12871,12 @@
     "Rename" : {
       "comment" : "File Menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إعادة تسمية"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12354,6 +12996,12 @@
     "Rename Folder" : {
       "comment" : "Menu Library",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إعادة تسمية المجلد"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12473,6 +13121,12 @@
     "Rename Tag" : {
       "comment" : "Menu Library",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إعادة تسمية الوسم"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12591,6 +13245,12 @@
     },
     "Rename Tags" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إعادة تسمية الوسوم"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12709,6 +13369,12 @@
     },
     "Repository not found" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لم يُعثر على المستودع"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12828,6 +13494,12 @@
     "Reveal in Finder" : {
       "comment" : "File Menu\nMenu Library",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إظهار في Finder"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12946,6 +13618,12 @@
     },
     "Search" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بحث"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -12986,6 +13664,12 @@
     },
     "Search and create" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بحث وإنشاء"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13105,6 +13789,12 @@
     "Search and Create" : {
       "comment" : "File Menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بحث وإنشاء"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13223,6 +13913,12 @@
     },
     "Settings" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الإعدادات"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13346,6 +14042,12 @@
     "Show in Finder" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إظهار في Finder"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13464,6 +14166,12 @@
     },
     "Show Note List" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إظهار قائمة الملاحظات"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13583,6 +14291,12 @@
     "Show Options" : {
       "comment" : "Menu Library",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إظهار الخيارات"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13701,6 +14415,12 @@
     },
     "Show Sidebar" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إظهار الشريط الجانبي"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13820,6 +14540,12 @@
     "Show view options" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إظهار خيارات العرض"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -13939,6 +14665,12 @@
     "Sort by" : {
       "comment" : "View menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الفرز حسب"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14057,6 +14789,12 @@
     },
     "SSH error" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "خطأ SSH"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14176,6 +14914,12 @@
     "Tags" : {
       "comment" : "Sidebar label",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الوسوم"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14295,6 +15039,12 @@
     "This action cannot be undone." : {
       "comment" : "Delete menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا يمكن التراجع عن هذا الإجراء."
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14413,6 +15163,12 @@
     },
     "Todo" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المهام"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14532,6 +15288,12 @@
     "Toggle preview" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إظهار المعاينة أو إخفاؤها"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14651,6 +15413,12 @@
     "Trash" : {
       "comment" : "Sidebar label",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "سلة المهملات"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14770,6 +15538,12 @@
     "Unlink External Folder" : {
       "comment" : "Menu Library",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إلغاء ربط المجلد الخارجي"
+          }
+        },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14811,6 +15585,12 @@
     "Unlock" : {
       "comment" : "File Menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فتح القفل"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -14929,6 +15709,12 @@
     },
     "Unlock Folder" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فتح قفل المجلد"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15048,6 +15834,12 @@
     "Unpin" : {
       "comment" : "File Menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إلغاء التثبيت"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15166,6 +15958,12 @@
     },
     "Untagged" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بلا وسوم"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15286,6 +16084,12 @@
       "comment" : "Untitled Note",
       "extractionState" : "migrated",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ملاحظة بلا عنوان"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15405,6 +16209,12 @@
     "Update Web Page" : {
       "comment" : "File Menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تحديث صفحة الويب"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15523,6 +16333,12 @@
     },
     "Upload error" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "خطأ في الرفع"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15641,6 +16457,12 @@
     },
     "URL has been copied to clipboard" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم نسخ URL إلى الحافظة"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15759,6 +16581,12 @@
     },
     "Verify Password:" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تأكيد كلمة المرور:"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15878,6 +16706,12 @@
     "View" : {
       "comment" : "Menu",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عرض"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -15996,6 +16830,12 @@
     },
     "We are detect that you are install FSNotes from Mac App Store with default storage in iCloud Drive, do you want to move old database in iCloud Drive?" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم اكتشاف أنك ثبّت FSNotes من Mac App Store وأن التخزين الافتراضي في iCloud Drive. هل تريد نقل قاعدة البيانات القديمة إلى iCloud Drive؟"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16120,6 +16960,12 @@
     },
     "We can not move \"{DST_PATH}\" because this item already exist in selected destination." : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذّر نقل \"{DST_PATH}\" لأن هذا العنصر موجود بالفعل في الوجهة المحددة."
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16238,6 +17084,12 @@
     },
     "Web" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الويب"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16356,6 +17208,12 @@
     },
     "Web publishing error" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "خطأ في النشر على الويب"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16474,6 +17332,12 @@
     },
     "Wrong password" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "كلمة المرور غير صحيحة"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16592,6 +17456,12 @@
     },
     "Wrong repeated password" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تأكيد كلمة المرور لا يطابق كلمة المرور"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16710,6 +17580,12 @@
     },
     "Yes" : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نعم"
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
@@ -16828,6 +17704,12 @@
     },
     "You cannot move an already encrypted note to an encrypted directory. You must first decrypt the note and repeat the steps." : {
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا يمكن نقل ملاحظة مشفّرة إلى مجلد مشفّر. يجب أولًا فك تشفير الملاحظة ثم تكرار الخطوات."
+          }
+        },
         "ar-IQ" : {
           "stringUnit" : {
             "state" : "translated",
