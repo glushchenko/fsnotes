@@ -655,10 +655,10 @@ public class Project: NSObject {
         return storage.noteList.filter({ $0.project.url.path == self.url.path })
     }
     
-    public func countNotes(contains image: URL) -> Int {
+    public func countNotes(contains image: URL, excluding excludedNote: Note? = nil) -> Int {
         let notes = getNotes()
         var qty = 0
-        for note in notes {
+        for note in notes where note !== excludedNote {
             if let images = note.imageUrl {
                 if images.contains(where: { $0.path == image.path }) {
                     qty += 1

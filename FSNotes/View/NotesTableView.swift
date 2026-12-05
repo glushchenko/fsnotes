@@ -595,12 +595,14 @@ class NotesTableView: NSTableView,
         
         for (src, dst) in urls {
             do {
-                if let note = storage.getBy(url: src) {
-                    storage.removeBy(note: note)
+                if let note = storage.getBy(url: src) ?? storage.importNote(url: src) {
                     if let destination = Storage.shared().getProjectByNote(url: dst) {
                         note.moveImages(to: destination)
                     }
+                    
+                    storage.removeBy(note: note)
                 }
+                
                 try FileManager.default.moveItem(at: src, to: dst)
                 invertedMapping[dst] = src
             } catch {

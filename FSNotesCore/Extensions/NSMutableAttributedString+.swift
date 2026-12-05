@@ -148,9 +148,7 @@ extension NSMutableAttributedString {
     }
 
     public func unloadAttachments() -> NSMutableAttributedString {
-        return
-            unloadTasks()
-            .unloadImagesAndFiles()
+        return unloadTasks().unloadImagesAndFiles()
     }
 
     public func loadAttachments(_ note: Note) -> NSMutableAttributedString {

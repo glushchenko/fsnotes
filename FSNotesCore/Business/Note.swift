@@ -636,8 +636,30 @@ public class Note: NSObject  {
     }
 
     public func move(from imageURL: URL, imagePath: String, to project: Project, copy: Bool = false) {
-        let dstPrefix = getAttachPrefix(url: imageURL)
+        guard let attachment = transferAttachment(from: imageURL, to: project, copy: copy) else { return }
+        
+        let originalPath = imagePath.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? imagePath
+        let newPath = attachment.path.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? attachment.path
+        
+        let find = "](" + originalPath + ")"
+        let replace = "](" + newPath + ")"
+
+        guard find != replace else { return }
+
+        while content.mutableString.contains(find) {
+            let range = content.mutableString.range(of: find)
+            content.replaceCharacters(in: range, with: replace)
+        }
+    }
+
+    private func transferAttachment(from source: URL, to project: Project, copy: Bool) -> (url: URL, path: String)? {
+        let dstPrefix = getAttachPrefix(url: source)
         let dest = project.url.appendingPathComponent(dstPrefix, isDirectory: true)
+        let fileManager = FileManager.default
+
+        if !copy && source.deletingLastPathComponent().standardizedFileURL.path == dest.standardizedFileURL.path {
+            return (source, dstPrefix + source.lastPathComponent)
+        }
 
         if !FileManager.default.fileExists(atPath: dest.path) {
             try? FileManager.default.createDirectory(at: dest, withIntermediateDirectories: false, attributes: nil)
@@ -647,53 +669,49 @@ public class Note: NSObject  {
             }
         }
 
+        guard let fileName = ImagesProcessor.getFileName(from: source, to: dest, ext: source.pathExtension) else { return nil }
+        let destination = dest.appendingPathComponent(fileName)
+
         do {
             if copy {
-                try FileManager.default.copyItem(at: imageURL, to: dest)
+                try fileManager.copyItem(at: source, to: destination)
             } else {
-                try FileManager.default.moveItem(at: imageURL, to: dest)
+                try fileManager.moveItem(at: source, to: destination)
             }
+            return (destination, dstPrefix + fileName)
         } catch {
-            if let fileName = ImagesProcessor.getFileName(from: imageURL, to: dest, ext: imageURL.pathExtension) {
-                let dest = dest.appendingPathComponent(fileName)
-
-                if copy {
-                    try? FileManager.default.copyItem(at: imageURL, to: dest)
-                } else {
-                    try? FileManager.default.moveItem(at: imageURL, to: dest)
-                }
-
-                let prefix = "]("
-                let postfix = ")"
-                
-                let imagePath = imagePath.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? imagePath
-
-                let find = prefix + imagePath + postfix
-                let replace = prefix + dstPrefix + fileName + postfix
-
-                guard find != replace else { return }
-
-                while content.mutableString.contains(find) {
-                    let range = content.mutableString.range(of: find)
-                    content.replaceCharacters(in: range, with: replace)
-                }
-            }
+            print("Attachment transfer error: \(error)")
+            return nil
         }
     }
 
     public func moveImages(to project: Project) {
         if type == .Markdown && container == .none {
-            let imagesMeta = content.getImagesAndFiles()
-            for imageMeta in imagesMeta {
+            if !isLoaded && content.length == 0 {
+                forceReload()
+            }
+
+            var transferred: [URL: (url: URL, path: String)] = [:]
+            let range = NSRange(location: 0, length: content.length)
+            
+            content.enumerateAttribute(.attachment, in: range) { value, range, _ in
+                guard value != nil, let imageMeta = content.getMeta(at: range.location) else { return }
                 let imagePath = project.url.appendingPathComponent(imageMeta.path).path
                 project.storage.hideImages(directory: imagePath, srcPath: imagePath)
 
-                // Copy if image used more then one time on project
-                let copy = self.project.countNotes(contains: imageMeta.url) > 0
-                move(from: imageMeta.url, imagePath: imageMeta.path, to: project, copy: copy)
+                let source = imageMeta.url
+                let copy = self.project.countNotes(contains: source, excluding: self) > 0
+
+                guard let attachment = transferred[source] ?? transferAttachment(from: source, to: project, copy: copy) else { return }
+                transferred[source] = attachment
+                
+                content.addAttributes([.attachmentUrl: attachment.url, .attachmentPath: attachment.path], range: range)
             }
 
-            if imagesMeta.count > 0 {
+            if !transferred.isEmpty {
+                imageUrl = imageUrl?.map { transferred[$0]?.url ?? $0 }
+                attachments = attachments?.map { transferred[$0]?.url ?? $0 }
+                
                 if save() {
                     Storage.shared().add(self)
                 }
