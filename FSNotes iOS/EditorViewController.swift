@@ -471,8 +471,7 @@ class EditorViewController: UIViewController,
         // Decode multibyte offset for Emoji like "🇺🇦"
         let startIndex = textView.text.index(textView.text.startIndex, offsetBy: range.lowerBound + 2)
         let startRange = NSRange(startIndex...startIndex, in: textView.text)
-        // NSRange lengths are UTF-16 units; word.count would split surrogate pairs.
-        let replacementRange = NSRange(location: startRange.lowerBound, length: word.utf16.count)
+        let replacementRange = NSRange(location: startRange.lowerBound, length: word.count)
 
         complete(offset: replacementRange.location, replacementRange: replacementRange)
     }
