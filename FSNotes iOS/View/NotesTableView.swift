@@ -186,10 +186,17 @@ class NotesTableView: UITableView,
             self.viewDelegate?.sidebarTableView.removeTags(in: [note])
             let isTrashed = note.isTrash()
             note.remove()
-            self.removeRows(notes: [note])
+            
             if note.isEmpty() || isTrashed {
                 vc.storage.removeBy(note: note)
             }
+            
+            self.removeRows(notes: [note])
+            
+            if vc.isActiveTableUpdating {
+                vc.reloadNotesTable()
+            }
+            
             completion(true)
         }
         deleteAction.image = UIImage(systemName: "trash")
@@ -598,7 +605,7 @@ class NotesTableView: UITableView,
     }
     
     public func removeRows(notes: [Note]) {
-        guard notes.count > 0, let vc = viewDelegate, vc.isNoteInsertionAllowed() else { return }
+        guard !notes.isEmpty, let vc = viewDelegate else { return }
 
         vc.removeSpotlightIndex(notes: notes)
 

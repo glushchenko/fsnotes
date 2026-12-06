@@ -932,6 +932,11 @@ class ViewController: UIViewController, UISearchBarDelegate, UIGestureRecognizer
             }
 
             DispatchQueue.main.async {
+                guard !operation.isCancelled else {
+                    completion?()
+                    return
+                }
+
                 self.setNavTitle(qty: String(notes.count))
 
                 if DispatchTime.now() < self.accessTime {
