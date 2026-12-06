@@ -477,7 +477,10 @@ class EditorViewController: UIViewController,
     private func isBetweenBraces(location: Int) -> (String, NSRange)? {
         let storage = editArea.textStorage
         let string = Array(storage.string)
-        let length = storage.length
+
+        // `location` and the indexes below count Characters, while storage.length counts
+        // UTF-16 units. Emoji make storage.length larger, so bound the scan by the array.
+        let length = string.count
 
         var firstLeftFound = false
         var firstRigthFound = false
@@ -1401,7 +1404,12 @@ class EditorViewController: UIViewController,
         previewView.load(note: note, force: true)
     }
 
-    func textView(_ textView: UITextView, shouldInteractWith URL: URL, in characterRange: NSRange, interaction: UITextItemInteraction) -> Bool {
+    // UIKit passes a nil URL when a .link value is a string it cannot parse strictly,
+    // e.g. Markdown destinations with Chinese text or spaces: `[参考](参考资料.md)`.
+    // A non-optional `URL` parameter traps while bridging that nil, so accept `URL?`
+    // (the compiler warns about the optionality mismatch; that is intended).
+    @objc(textView:shouldInteractWithURL:inRange:interaction:)
+    func textView(_ textView: UITextView, shouldInteractWith URL: URL?, in characterRange: NSRange, interaction: UITextItemInteraction) -> Bool {
         let textLength = textView.textStorage.length
         guard characterRange.location >= 0,
               characterRange.location < textLength,
@@ -1409,6 +1417,9 @@ class EditorViewController: UIViewController,
               characterRange.length <= textLength - characterRange.location else {
             return false
         }
+
+        // Leave unparsable links to tapHandler, which places the caret or opens them.
+        guard let URL = URL else { return false }
 
         if URL.absoluteString.starts(with: "fsnotes://find?id=") {
             if interaction == .invokeDefaultAction {
