@@ -163,7 +163,12 @@ final class MPreviewFindPanel: NSVisualEffectView, NSSearchFieldDelegate {
     }
 
     func updateStatus(current: Int, total: Int) {
-        statusLabel.stringValue = total > 0 ? "\(current) from \(total)" : "Not found"
+        if total > 0 {
+            let format = NSLocalizedString("%ld of %ld", comment: "Preview search position: current match, then total matches")
+            statusLabel.stringValue = String.localizedStringWithFormat(format, current, total)
+        } else {
+            statusLabel.stringValue = NSLocalizedString("Not found", comment: "Preview search found no matches")
+        }
     }
 
     func clear() {
