@@ -524,26 +524,37 @@ class NotesTableView: NSTableView,
         }
     }
     
-    public func removeRows(notes: [Note]) {
-        guard let vc = ViewController.shared() else { return }
+    public func removeRows(notes: [Note], animated: Bool = true) {
+        guard !notes.isEmpty, let vc = ViewController.shared() else { return }
 
+        var pending = Set(notes.map(ObjectIdentifier.init))
         var indexSet = IndexSet()
-        for note in notes {
-            if let i = noteList.firstIndex(where: {$0 === note}) {
-                indexSet.insert(i)
+        let selectedRows = animated ? IndexSet() : selectedRowIndexes
+        var remainingSelection = IndexSet()
+        var remainingNotes = [Note]()
+        for (index, note) in noteList.enumerated() {
+            if pending.remove(ObjectIdentifier(note)) != nil {
+                indexSet.insert(index)
+            } else {
+                if selectedRows.contains(index) {
+                    remainingSelection.insert(remainingNotes.count)
+                }
+                remainingNotes.append(note)
             }
         }
         
         guard !indexSet.isEmpty else { return }
         
-        beginUpdates()
-        
-        for i in indexSet.sorted().reversed() {
-            noteList.remove(at: i)
+        if animated {
+            beginUpdates()
+            noteList = remainingNotes
+            removeRows(at: indexSet, withAnimation: .slideDown)
+            endUpdates()
+        } else {
+            noteList = remainingNotes
+            reloadData()
+            selectRowIndexes(remainingSelection, byExtendingSelection: false)
         }
-        
-        removeRows(at: indexSet, withAnimation: .slideDown)
-        endUpdates()
 
         if UserDefaultsManagement.inlineTags {
             vc.sidebarOutlineView.removeTags(notes: notes)

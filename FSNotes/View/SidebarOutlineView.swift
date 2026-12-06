@@ -809,7 +809,7 @@ class SidebarOutlineView: NSOutlineView,
             SandboxBookmark().removeBy(item.url)
         }
 
-        vc.sidebarOutlineView.removeRows(projects: projects)
+        vc.sidebarOutlineView.removeRows(projects: projects, animatedNotes: false)
         vc.sidebarOutlineView.selectRowIndexes([0], byExtendingSelection: false)
         vc.updateTable()
     }
@@ -1219,7 +1219,7 @@ class SidebarOutlineView: NSOutlineView,
         storage.loadProjectRelations()
     }
     
-    public func removeRows(projects: [Project]) {
+    public func removeRows(projects: [Project], animatedNotes: Bool = true) {
         
         // Append and remove childs too if exist
         var projects = projects
@@ -1238,7 +1238,7 @@ class SidebarOutlineView: NSOutlineView,
             
             // Remove notes from NoteTableView
             let notes = project.getNotes()
-            viewDelegate?.notesTableView.removeRows(notes: notes)
+            viewDelegate?.notesTableView.removeRows(notes: notes, animated: animatedNotes)
             
             // Remove projects from SidebarOutlineView
             remove(project: project)
@@ -1619,16 +1619,19 @@ class SidebarOutlineView: NSOutlineView,
     }
 
     public func removeTags(_ tags: [String]) {
-        var removeTags = [String]()
+        guard !tags.isEmpty else { return }
 
-        for tag in tags {
-            if isAllowTagRemoving(tag) {
-                removeTags.append(tag)
+        // A tag remains in the sidebar while it or any of its child tags is in use.
+        var retainedTags = Set<String>()
+        for tag in getAllTags() {
+            retainedTags.insert(tag)
+            for separator in tag.indices where tag[separator] == "/" {
+                retainedTags.insert(String(tag[..<separator]))
             }
         }
 
         beginUpdates()
-        for tag in removeTags {
+        for tag in tags where retainedTags.insert(tag).inserted {
             remove(tagName: tag)
         }
         endUpdates()
