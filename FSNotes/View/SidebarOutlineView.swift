@@ -1670,8 +1670,14 @@ class SidebarOutlineView: NSOutlineView,
     public func getAllTags() -> [String] {
         var projects = getSidebarProjects()
         let selectedItem = item(atRow: selectedRow) as? SidebarItem
+        
+        let selectedInbox = getSidebarItems()?.contains(where: { $0.type == .Inbox }) == true
+        let firstItem = sidebarItems?.first as? SidebarItem
+        let defaultsToInbox = selectedItem == nil && projects == nil && firstItem?.type == .Inbox
 
-        if selectedItem?.type == .All || projects == nil {
+        if selectedInbox || defaultsToInbox {
+            projects = storage.getProjects().filter { $0.isDefault }
+        } else if selectedItem?.type == .All || projects == nil {
             projects = storage.getProjects().filter { !$0.isTrash && $0.settings.showInCommon }
         }
 
