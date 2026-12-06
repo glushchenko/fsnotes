@@ -1668,24 +1668,19 @@ class SidebarOutlineView: NSOutlineView,
     }
 
     public func getAllTags() -> [String] {
-        var tags: Set<String> = []
-        var projects: [Project]? = getSidebarProjects()
+        var projects = getSidebarProjects()
         let selectedItem = item(atRow: selectedRow) as? SidebarItem
 
-
         if selectedItem?.type == .All || projects == nil {
-            projects = storage.getProjects().filter({ !$0.isTrash && $0.settings.showInCommon })
+            projects = storage.getProjects().filter { !$0.isTrash && $0.settings.showInCommon }
         }
 
-        if let projects = projects {
-            for project in projects {
-                let projectTags = project.getAllTags()
-                for tag in projectTags {
-                    if !tags.contains(tag) {
-                        tags.insert(tag)
-                    }
-                }
-            }
+        guard let projects, !projects.isEmpty else { return [] }
+
+        let projectURLs = Set(projects.map(\.url))
+        var tags = Set<String>()
+        for note in storage.noteList where projectURLs.contains(note.project.url) {
+            tags.formUnion(note.tags)
         }
 
         return Array(tags)
