@@ -661,18 +661,21 @@ class EditTextView: NSTextView, NSTextFinderClient, NSSharingServicePickerDelega
         return false
     }
 
+    private static let legacyStringType = NSPasteboard.PasteboardType("NSStringPboardType")
+
     override var writablePasteboardTypes: [NSPasteboard.PasteboardType] {
         get {
             return [
                 NSPasteboard.attributed,
                 NSPasteboard.PasteboardType.string,
+                Self.legacyStringType,
             ]
         }
     }
 
     override var readablePasteboardTypes: [NSPasteboard.PasteboardType] {
         get {
-            return super.readablePasteboardTypes + [NSPasteboard.attributed]
+            return super.readablePasteboardTypes + [NSPasteboard.attributed, .string]
         }
     }
 
@@ -684,10 +687,9 @@ class EditTextView: NSTextView, NSTextFinderClient, NSSharingServicePickerDelega
         let range = selectedRange()
         let attributedString = NSMutableAttributedString(attributedString: storage.attributedSubstring(from: range))
 
-        if type == .string {
+        if type == .string || type == Self.legacyStringType {
             let plainText = attributedString.unloadAttachments().string
-            pboard.setString(plainText, forType: .string)
-            return true
+            return pboard.setString(plainText, forType: type)
         }
 
         if type == NSPasteboard.attributed {
