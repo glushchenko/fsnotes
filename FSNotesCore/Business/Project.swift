@@ -287,6 +287,11 @@ public class Project: NSObject {
             }
             #endif
 
+            if note.isTextBundle() && !UserDefaultsManagement.useTextBundleMetaToStoreDates {
+                note.loadCreationDate()
+                note.loadModifiedLocalAt()
+            }
+
             notes.append(note)
         }
 
@@ -588,6 +593,9 @@ public class Project: NSObject {
             if let note = fileSystemByURL[memoryNote.url] {
                 if memoryNote.modifiedLocalAt != note.modifiedLocalAt {
                     memoryNote.forceLoad()
+                    foundChanged.append(memoryNote)
+                } else if memoryNote.creationDate != note.creationDate {
+                    memoryNote.loadCreationDate()
                     foundChanged.append(memoryNote)
                 }
             }
