@@ -36,6 +36,7 @@ class ViewController: EditorViewController,
 
     private let searchQueue = OperationQueue()
     private let counterQueue = OperationQueue()
+    private var lastRenderedSortBy: SortBy?
 
     public static var gitQueue = OperationQueue()
     public static var gitQueueBusy: Bool = false
@@ -1616,6 +1617,18 @@ class ViewController: EditorViewController,
                 // NotesTableView owns AppKit state and its backing array must only
                 // be read or mutated on the main thread.
                 if orderedNotesList == self.notesTableView.getNoteList() {
+                    if self.lastRenderedSortBy != query.sortBy {
+                        self.lastRenderedSortBy = query.sortBy
+                        self.notesTableView.enumerateAvailableRowViews { rowView, row in
+                            guard row < orderedNotesList.count,
+                                  rowView.numberOfColumns > 0,
+                                  let cell = rowView.view(atColumn: 0) as? NoteCellView else {
+                                return
+                            }
+                            cell.date.stringValue = orderedNotesList[row].getDateForLabel()
+                        }
+                    }
+
                     // Important for cleanSearchAndEditArea completion handling.
                     completion()
                     return
@@ -1631,6 +1644,7 @@ class ViewController: EditorViewController,
                     selectedNotes.contains { $0 === orderedNotesList[index] }
                 })
 
+                self.lastRenderedSortBy = query.sortBy
                 self.notesTableView.setNoteList(notes: orderedNotesList)
                 self.notesTableView.reloadData()
                 self.notesTableView.selectRowIndexes(selectedIndexes, byExtendingSelection: false)
@@ -1958,9 +1972,7 @@ class ViewController: EditorViewController,
         let sort = UserDefaultsManagement.sort
         
         for item in sortItems.items {
-            if let id = item.identifier, id.rawValue ==  "SB.\(sort.rawValue)" {
-                item.state = NSControl.StateValue.on
-            }
+            item.state = item.identifier?.rawValue == "SB.\(sort.rawValue)" ? .on : .off
         }
     }
     
@@ -1994,12 +2006,23 @@ class ViewController: EditorViewController,
                     }
                 }
                 
+                if key == "sortBy" || key == "sortDirection" {
+                    DispatchQueue.main.async {
+                        self.loadSortBySetting()
+                        self.buildSearchQuery()
+                        self.updateTable()
+                    }
+                }
+
                 if key.startsWith(string: "es.fsnot.project-settings") {
                     let settingsKey = key.replacingOccurrences(of: "es.fsnot.project-settings", with: "")
                     if let project = storage.getProjectBy(settingsKey: settingsKey) {
                         project.reloadSettings()
 
                         DispatchQueue.main.async {
+                            self.buildSearchQuery()
+                            self.updateTable()
+
                             if let result = project.loadWebAPI() {
                                 let toReload = result.0 + result.1
 
