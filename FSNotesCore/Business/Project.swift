@@ -589,6 +589,12 @@ public class Project: NSObject {
                 if memoryNote.modifiedLocalAt != note.modifiedLocalAt {
                     memoryNote.forceLoad()
                     foundChanged.append(memoryNote)
+                } else if memoryNote.creationDate != note.creationDate,
+                          let created = memoryNote.getFileCreationDate(),
+                          created != memoryNote.creationDate {
+                    // Sync can restore the creation date without changing the contents.
+                    memoryNote.creationDate = created
+                    foundChanged.append(memoryNote)
                 }
             }
         }
